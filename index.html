@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -12,9 +13,9 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        background: linear-gradient(120deg, #2980b9, #8e44ad);
+        background: linear-gradient(100deg, #2980b9, #8e44ad);
         animation: gradientBG 15s ease infinite;
-        color: #fff;
+        color: #241e94;
     }
 
     @keyframes gradientBG {
@@ -32,12 +33,12 @@
     }
 
     .login-box {
-        background: rgba(0,0,0,0.5);
-        padding: 40px;
+        background: rgba(0,0,0,0.3);
+        padding: 27px;
         border-radius: 25px;
         box-shadow: 0 0 35px rgba(0,0,0,0.6);
         text-align: center;
-        width: 400px;
+        width: 250px; /* أصغر بشكل واضح */
         backdrop-filter: blur(10px);
         transition: 0.5s;
     }
@@ -48,64 +49,64 @@
     }
 
     h2 {
-        margin-bottom: 25px;
-        font-size: 28px;
+        margin-bottom: 22px;
+        font-size: 24px;
         color: #00eaff;
         text-shadow: 1px 1px 5px #000;
     }
 
     input {
-        width: 100%;
-        padding: 15px;
+        width: 90%;
+        padding: 10px;
         margin: 10px 0;
-        border-radius: 20px;
+        border-radius: 15px;
         border: 2px solid rgba(255,255,255,0.5);
         background: rgba(255,255,255,0.1);
         color: #fff;
-        font-size: 16px;
+        font-size: 14px;
         transition: 0.3s;
         text-align: right;
-        box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        box-shadow: 0 0 8px rgba(0,0,0,0.3);
     }
 
     input:focus {
         background: rgba(255,255,255,0.25);
-        transform: scale(1.05);
-        box-shadow: 0 0 15px #00eaff;
+        transform: scale(1.03);
+        box-shadow: 0 0 12px #00eaff;
         border-color: #00eaff;
     }
 
     .btn {
         width: 100%;
-        padding: 15px;
-        margin-top: 10px;
-        border-radius: 20px;
+        padding: 12px;
+        margin-top: 8px;
+        border-radius: 15px;
         background: linear-gradient(45deg, #ff512f, #dd2476);
         border: none;
         color: #fff;
-        font-size: 18px;
+        font-size: 16px;
         cursor: pointer;
         font-weight: bold;
         transition: 0.3s;
-        box-shadow: 0 0 10px #dd2476;
+        box-shadow: 0 0 8px #dd2476;
     }
 
     .btn:hover {
-        transform: scale(1.07);
-        box-shadow: 0 0 20px #ff512f, 0 0 30px #dd2476;
+        transform: scale(1.05);
+        box-shadow: 0 0 15px #ff512f, 0 0 20px #dd2476;
         opacity: 0.9;
     }
 
     .message {
-        margin-top: 15px;
-        font-size: 16px;
+        margin-top: 12px;
+        font-size: 14px;
         display: none;
-        text-shadow: 1px 1px 3px #000;
+        text-shadow: 1px 1px 3px #1f1fca00;
     }
 
     .footer {
         margin-top: 25px;
-        font-size: 14px;
+        font-size: 12px;
         color: #fff;
         opacity: 0.8;
         text-shadow: 1px 1px 2px #000;
@@ -125,7 +126,7 @@
     <input type="password" id="password" placeholder="كلمة المرور" autocomplete="off" />
     <button class="btn" onclick="sendMessage()">تسجيل الدخول</button>
     <p class="message" id="msg"></p>
-    <div class="footer">إعداد المهندس : محمدامين</div>
+    <div class="footer">برمجة : م . محمد أمين</div>
 </div>
 
 <script>
@@ -166,4 +167,4 @@ function sendMessage() {
 </script>
 
 </body>
-</html>   
+</html>
